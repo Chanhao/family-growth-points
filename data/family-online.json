@@ -64,7 +64,8 @@
           "name": "cat",
           "emoji": "🐱",
           "label": "小猫"
-        }
+        },
+        "parentPin": "0511"
       }
     },
     {
@@ -125,7 +126,8 @@
             "points": -2
           }
         ],
-        "entries": []
+        "entries": [],
+        "parentPin": "0511"
       }
     }
   ]
