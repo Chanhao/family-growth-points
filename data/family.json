@@ -1,0 +1,57 @@
+{
+  "active": "first",
+  "members": [
+    {
+      "id": "first",
+      "data": {
+        "name": "成易乐",
+        "cashRate": 1,
+        "tvRate": 1,
+        "rules": [
+          {
+            "name": "早上自己穿衣服",
+            "points": 5
+          },
+          {
+            "name": "考试95–99分",
+            "points": 5
+          },
+          {
+            "name": "考试100分",
+            "points": 10
+          },
+          {
+            "name": "主动完成作业",
+            "points": 5
+          },
+          {
+            "name": "认真阅读20分钟",
+            "points": 3
+          },
+          {
+            "name": "自己整理书包",
+            "points": 3
+          },
+          {
+            "name": "主动帮忙做家务",
+            "points": 3
+          },
+          {
+            "name": "按时洗漱睡觉",
+            "points": 3
+          },
+          {
+            "name": "约定的任务未完成",
+            "points": -3
+          },
+          {
+            "name": "玩后未收拾，提醒后仍不整理",
+            "points": -2
+          }
+        ],
+        "entries": []
+      }
+    }
+  ],
+  "cashRateOneYuan": true
+}
