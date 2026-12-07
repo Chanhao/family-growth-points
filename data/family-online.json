@@ -57,6 +57,11 @@
             "id": "75a46902-cd4b-44af-87a9-4d02e24cc0eb",
             "name": "玩后未收拾,提醒后仍不整理",
             "points": -2
+          },
+          {
+            "id": "bdeba3b1-6768-42e7-9a6e-8b113b1f7e82",
+            "name": "喝牛奶",
+            "points": 10
           }
         ],
         "entries": [],
