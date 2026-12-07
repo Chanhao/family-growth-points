@@ -59,7 +59,12 @@
             "points": -2
           }
         ],
-        "entries": []
+        "entries": [],
+        "pet": {
+          "name": "cat",
+          "emoji": "🐱",
+          "label": "小猫"
+        }
       }
     },
     {
