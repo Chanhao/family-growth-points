@@ -64,7 +64,16 @@
             "points": 10
           }
         ],
-        "entries": [],
+        "entries": [
+          {
+            "id": "25957639-5c44-4173-b13f-e28d1a627f44",
+            "date": "2026-12-07",
+            "name": "主动完成作业",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "d5d2eefb-2fa8-465e-bed6-987e6dc34ff8"
+          }
+        ],
         "parentPin": "0511",
         "pets": [
           {
