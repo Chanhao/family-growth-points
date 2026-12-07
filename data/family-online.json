@@ -61,8 +61,15 @@
         ],
         "entries": [],
         "parentPin": "0511",
-        "pets": [],
-        "activePetId": null,
+        "pets": [
+          {
+            "id": "2fe42dbe-614a-45c0-8a88-2266aefcf6fb",
+            "name": "圆滚滚",
+            "emoji": "🐹",
+            "label": "仓鼠"
+          }
+        ],
+        "activePetId": "2fe42dbe-614a-45c0-8a88-2266aefcf6fb",
         "petBase": 0
       }
     },
