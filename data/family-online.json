@@ -60,12 +60,10 @@
           }
         ],
         "entries": [],
-        "pet": {
-          "name": "cat",
-          "emoji": "🐱",
-          "label": "小猫"
-        },
-        "parentPin": "0511"
+        "parentPin": "0511",
+        "pets": [],
+        "activePetId": null,
+        "petBase": 0
       }
     },
     {
@@ -127,7 +125,10 @@
           }
         ],
         "entries": [],
-        "parentPin": "0511"
+        "parentPin": "0511",
+        "pets": [],
+        "activePetId": null,
+        "petBase": 0
       }
     }
   ]
