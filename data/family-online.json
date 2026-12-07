@@ -72,6 +72,14 @@
             "points": 2,
             "kind": "score",
             "ruleId": "d5d2eefb-2fa8-465e-bed6-987e6dc34ff8"
+          },
+          {
+            "id": "57378c7c-1896-42fc-8cd2-41b831e73284",
+            "date": "2026-12-07",
+            "name": "认真阅读20分钟",
+            "points": 3,
+            "kind": "score",
+            "ruleId": "80d9a432-d401-4fbb-9656-8385ab0b5e22"
           }
         ],
         "parentPin": "0511",
