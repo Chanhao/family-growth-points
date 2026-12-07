@@ -72,6 +72,14 @@
             "points": 2,
             "kind": "score",
             "ruleId": "d5d2eefb-2fa8-465e-bed6-987e6dc34ff8"
+          },
+          {
+            "id": "87720927-d67c-45a9-aa13-138e62f82585",
+            "date": "2026-12-07",
+            "name": "早上自己穿衣服",
+            "points": 5,
+            "kind": "score",
+            "ruleId": "1370b739-1392-43a2-8881-c168398589e1"
           }
         ],
         "parentPin": "0511",
