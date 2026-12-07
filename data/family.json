@@ -49,15 +49,7 @@
             "points": -2
           }
         ],
-        "entries": [
-          {
-            "id": "bb88701c-d748-4892-8da3-75dd0c4f7678",
-            "date": "2026-12-07",
-            "name": "同步测试（测试后撤销）",
-            "points": 1,
-            "kind": "score"
-          }
-        ]
+        "entries": []
       }
     }
   ],
