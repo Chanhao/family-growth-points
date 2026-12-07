@@ -80,6 +80,14 @@
             "points": 3,
             "kind": "score",
             "ruleId": "80d9a432-d401-4fbb-9656-8385ab0b5e22"
+          },
+          {
+            "id": "0e8f2a0a-be46-43a1-b533-80030bd846d0",
+            "date": "2026-12-07",
+            "name": "按时洗漱睡觉",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
           }
         ],
         "parentPin": "0511",
