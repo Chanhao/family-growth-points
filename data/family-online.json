@@ -88,6 +88,14 @@
             "points": 2,
             "kind": "score",
             "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
+          },
+          {
+            "id": "3eb5e37f-8952-4a2a-908f-7c1fa66cfa50",
+            "date": "2026-12-08",
+            "name": "主动完成作业",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "d5d2eefb-2fa8-465e-bed6-987e6dc34ff8"
           }
         ],
         "parentPin": "0511",
