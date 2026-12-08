@@ -104,6 +104,13 @@
             "points": 2,
             "kind": "score",
             "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
+          },
+          {
+            "id": "f27ba77b-c224-42c8-bb4e-2a1a2f5891f9",
+            "date": "2026-12-09",
+            "name": "兑换电视 4 分钟",
+            "points": -4,
+            "kind": "redeem"
           }
         ],
         "parentPin": "0511",
