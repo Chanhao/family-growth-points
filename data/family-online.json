@@ -116,6 +116,14 @@
             "name": "兑换电视 4 分钟",
             "points": -4,
             "kind": "redeem"
+          },
+          {
+            "id": "d8f7f5bc-0500-45d5-8d01-ffee7ffcbc4e",
+            "date": "2026-12-09",
+            "name": "主动完成作业",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "d5d2eefb-2fa8-465e-bed6-987e6dc34ff8"
           }
         ],
         "parentPin": "0511",
