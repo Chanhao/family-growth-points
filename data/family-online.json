@@ -132,6 +132,13 @@
             "points": 2,
             "kind": "score",
             "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
+          },
+          {
+            "id": "ad5c38e6-c686-4d13-be70-8c708ff7d968",
+            "date": "2026-12-10",
+            "name": "兑换3分钟电视",
+            "points": -3,
+            "kind": "score"
           }
         ],
         "parentPin": "0511",
