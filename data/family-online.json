@@ -139,6 +139,13 @@
             "name": "兑换3分钟电视",
             "points": -3,
             "kind": "score"
+          },
+          {
+            "id": "75db59b4-953d-45c0-b2b3-df5451b8d097",
+            "date": "2026-12-10",
+            "name": "主动看书",
+            "points": 3,
+            "kind": "score"
           }
         ],
         "parentPin": "0511",
