@@ -153,6 +153,13 @@
             "name": "按时洗漱睡觉",
             "points": 2,
             "kind": "score"
+          },
+          {
+            "id": "8311a2f7-5db6-4443-850f-f03f891b0637",
+            "date": "2026-12-11",
+            "name": "兑换电视 3 分钟",
+            "points": -3,
+            "kind": "redeem"
           }
         ],
         "parentPin": "0511",
