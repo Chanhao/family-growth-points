@@ -160,6 +160,14 @@
             "name": "兑换电视 3 分钟",
             "points": -3,
             "kind": "redeem"
+          },
+          {
+            "id": "ca1f7597-976d-4cbc-b4d2-26b765298ea4",
+            "date": "2026-12-13",
+            "name": "按时洗漱睡觉",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
           }
         ],
         "parentPin": "0511",
