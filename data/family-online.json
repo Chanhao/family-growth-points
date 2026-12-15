@@ -168,6 +168,14 @@
             "points": 2,
             "kind": "score",
             "ruleId": "17820dcd-021a-45a3-99dd-e603da8868ab"
+          },
+          {
+            "id": "dc7fa4c7-27d4-4f43-b672-cb53a190045b",
+            "date": "2026-12-15",
+            "name": "在学校喝完水杯里的水",
+            "points": 1,
+            "kind": "score",
+            "ruleId": "4f80844a-12a8-4740-8781-ccd8ffcd5593"
           }
         ],
         "parentPin": "0511",
