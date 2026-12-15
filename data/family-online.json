@@ -181,6 +181,14 @@
             "points": 1,
             "kind": "score",
             "ruleId": "4f80844a-12a8-4740-8781-ccd8ffcd5593"
+          },
+          {
+            "id": "ae1f9ab7-3101-426a-82f2-adb542761577",
+            "date": "2026-12-15",
+            "name": "认真阅读20分钟",
+            "points": 3,
+            "kind": "score",
+            "ruleId": "80d9a432-d401-4fbb-9656-8385ab0b5e22"
           }
         ],
         "parentPin": "0511",
