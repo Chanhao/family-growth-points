@@ -189,6 +189,13 @@
             "points": 3,
             "kind": "score",
             "ruleId": "80d9a432-d401-4fbb-9656-8385ab0b5e22"
+          },
+          {
+            "id": "54f1df8c-aff0-48a3-b71b-d4bad7cf0cb6",
+            "date": "2026-12-16",
+            "name": "英语学习",
+            "points": 2,
+            "kind": "score"
           }
         ],
         "parentPin": "0511",
