@@ -210,6 +210,14 @@
             "name": "主动打卡英语",
             "points": 2,
             "kind": "score"
+          },
+          {
+            "id": "894c4e03-d985-4165-b668-41b64dcdfa98",
+            "date": "2026-12-24",
+            "name": "主动帮忙做家务",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "4b15ce5e-4684-48b9-aa2c-44c3e93605b9"
           }
         ],
         "parentPin": "0511",
