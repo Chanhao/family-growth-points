@@ -218,6 +218,14 @@
             "points": 2,
             "kind": "score",
             "ruleId": "4b15ce5e-4684-48b9-aa2c-44c3e93605b9"
+          },
+          {
+            "id": "ba8b9502-70f5-43e6-8fba-6f1bf1661850",
+            "date": "2026-12-24",
+            "name": "自己整理书包",
+            "points": 2,
+            "kind": "score",
+            "ruleId": "87028301-38fa-4e43-af9c-a516635a3df5"
           }
         ],
         "parentPin": "0511",
